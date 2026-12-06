@@ -1,0 +1,298 @@
+2026-12-06 11:26:16,516 [INFO] __main__: Logging to file: logs/pipeline_run_2026-12-06T11-26-16Z.log
+2026-12-06 11:26:16,516 [INFO] __main__: === Stage 1/8: Ingestion ===
+2026-12-06 11:26:16,535 [INFO] src.ingestion: [ACC.NS] fetching fresh data
+2026-12-06 11:26:17,858 [INFO] src.ingestion: [AMBUJACEM.NS] fetching fresh data
+2026-12-06 11:26:18,727 [INFO] src.ingestion: [ULTRACEMCO.NS] fetching fresh data
+2026-12-06 11:26:19,634 [INFO] src.ingestion: [SHREECEM.NS] fetching fresh data
+2026-12-06 11:26:20,490 [INFO] src.ingestion: [JKCEMENT.NS] fetching fresh data
+2026-12-06 11:26:21,576 [INFO] src.ingestion: [RAMCOCEM.NS] fetching fresh data
+2026-12-06 11:26:22,586 [INFO] src.ingestion: [HEIDELBERG.NS] fetching fresh data
+2026-12-06 11:26:23,580 [INFO] src.ingestion: [DALBHARAT.NS] fetching fresh data
+2026-12-06 11:26:24,549 [INFO] src.ingestion: [INFY.NS] fetching fresh data
+2026-12-06 11:26:25,532 [INFO] src.ingestion: [TCS.NS] fetching fresh data
+2026-12-06 11:26:26,574 [INFO] src.ingestion: [WIPRO.NS] fetching fresh data
+2026-12-06 11:26:27,618 [INFO] src.ingestion: [HCLTECH.NS] fetching fresh data
+2026-12-06 11:26:28,458 [INFO] src.ingestion: [TECHM.NS] fetching fresh data
+2026-12-06 11:26:29,347 [INFO] src.ingestion: [LTIM.NS] fetching fresh data
+2026-12-06 11:26:29,576 [ERROR] yfinance: HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: LTIM.NS"}}}
+2026-12-06 11:26:29,719 [WARNING] src.ingestion: [LTIM.NS] attempt 1 failed: yfinance returned an empty info payload for LTIM.NS (no exception, but no usable data — likely a transient Yahoo-side issue or an invalid/delisted symbol)
+2026-12-06 11:26:31,906 [ERROR] yfinance: HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: LTIM.NS"}}}
+2026-12-06 11:26:31,971 [WARNING] src.ingestion: [LTIM.NS] attempt 2 failed: yfinance returned an empty info payload for LTIM.NS (no exception, but no usable data — likely a transient Yahoo-side issue or an invalid/delisted symbol)
+2026-12-06 11:26:36,155 [ERROR] yfinance: HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: LTIM.NS"}}}
+2026-12-06 11:26:36,220 [WARNING] src.ingestion: [LTIM.NS] attempt 3 failed: yfinance returned an empty info payload for LTIM.NS (no exception, but no usable data — likely a transient Yahoo-side issue or an invalid/delisted symbol)
+2026-12-06 11:26:36,621 [INFO] src.ingestion: [PERSISTENT.NS] fetching fresh data
+2026-12-06 11:26:37,486 [INFO] src.ingestion: [COFORGE.NS] fetching fresh data
+2026-12-06 11:26:38,500 [INFO] src.ingestion: [MPHASIS.NS] fetching fresh data
+2026-12-06 11:26:39,452 [INFO] src.ingestion: [LTTS.NS] fetching fresh data
+2026-12-06 11:26:40,320 [INFO] src.ingestion: [TATAELXSI.NS] fetching fresh data
+2026-12-06 11:26:41,168 [INFO] src.ingestion: [CYIENT.NS] fetching fresh data
+2026-12-06 11:26:42,101 [INFO] src.ingestion: [KPITTECH.NS] fetching fresh data
+2026-12-06 11:26:43,163 [INFO] src.ingestion: [HDFCBANK.NS] fetching fresh data
+2026-12-06 11:26:44,138 [INFO] src.ingestion: [ICICIBANK.NS] fetching fresh data
+2026-12-06 11:26:45,191 [INFO] src.ingestion: [SBIN.NS] fetching fresh data
+2026-12-06 11:26:46,151 [INFO] src.ingestion: [AXISBANK.NS] fetching fresh data
+2026-12-06 11:26:47,067 [INFO] src.ingestion: [KOTAKBANK.NS] fetching fresh data
+2026-12-06 11:26:48,011 [INFO] src.ingestion: [INDUSINDBK.NS] fetching fresh data
+2026-12-06 11:26:48,977 [INFO] src.ingestion: [FEDERALBNK.NS] fetching fresh data
+2026-12-06 11:26:49,927 [INFO] src.ingestion: [BANDHANBNK.NS] fetching fresh data
+2026-12-06 11:26:50,828 [INFO] src.ingestion: [IDFCFIRSTB.NS] fetching fresh data
+2026-12-06 11:26:51,813 [INFO] src.ingestion: [PNB.NS] fetching fresh data
+2026-12-06 11:26:52,724 [INFO] src.ingestion: [BANKBARODA.NS] fetching fresh data
+2026-12-06 11:26:53,666 [INFO] src.ingestion: [CANBK.NS] fetching fresh data
+2026-12-06 11:26:54,668 [INFO] src.ingestion: [UNIONBANK.NS] fetching fresh data
+2026-12-06 11:26:55,563 [INFO] src.ingestion: [AUBANK.NS] fetching fresh data
+2026-12-06 11:26:56,372 [INFO] src.ingestion: [RBLBANK.NS] fetching fresh data
+2026-12-06 11:26:57,196 [INFO] src.ingestion: [BANKINDIA.NS] fetching fresh data
+2026-12-06 11:26:58,057 [INFO] src.ingestion: [CENTRALBK.NS] fetching fresh data
+2026-12-06 11:26:58,872 [INFO] src.ingestion: [IOB.NS] fetching fresh data
+2026-12-06 11:26:59,891 [INFO] src.ingestion: [UCOBANK.NS] fetching fresh data
+2026-12-06 11:27:00,978 [INFO] src.ingestion: [BAJFINANCE.NS] fetching fresh data
+2026-12-06 11:27:01,989 [INFO] src.ingestion: [BAJAJFINSV.NS] fetching fresh data
+2026-12-06 11:27:02,878 [INFO] src.ingestion: [CHOLAFIN.NS] fetching fresh data
+2026-12-06 11:27:03,812 [INFO] src.ingestion: [MUTHOOTFIN.NS] fetching fresh data
+2026-12-06 11:27:04,760 [INFO] src.ingestion: [LICHSGFIN.NS] fetching fresh data
+2026-12-06 11:27:05,752 [INFO] src.ingestion: [SHRIRAMFIN.NS] fetching fresh data
+2026-12-06 11:27:06,718 [INFO] src.ingestion: [PFC.NS] fetching fresh data
+2026-12-06 11:27:07,645 [INFO] src.ingestion: [RECLTD.NS] fetching fresh data
+2026-12-06 11:27:08,599 [INFO] src.ingestion: [IRFC.NS] fetching fresh data
+2026-12-06 11:27:09,453 [INFO] src.ingestion: [HUDCO.NS] fetching fresh data
+2026-12-06 11:27:10,464 [INFO] src.ingestion: [BAJAJHLDNG.NS] fetching fresh data
+2026-12-06 11:27:11,405 [INFO] src.ingestion: [SBICARD.NS] fetching fresh data
+2026-12-06 11:27:12,426 [INFO] src.ingestion: [MANAPPURAM.NS] fetching fresh data
+2026-12-06 11:27:13,481 [INFO] src.ingestion: [POONAWALLA.NS] fetching fresh data
+2026-12-06 11:27:14,499 [INFO] src.ingestion: [HDFCLIFE.NS] fetching fresh data
+2026-12-06 11:27:15,516 [INFO] src.ingestion: [SBILIFE.NS] fetching fresh data
+2026-12-06 11:27:16,388 [INFO] src.ingestion: [ICICIPRULI.NS] fetching fresh data
+2026-12-06 11:27:17,302 [INFO] src.ingestion: [ICICIGI.NS] fetching fresh data
+2026-12-06 11:27:18,229 [INFO] src.ingestion: [LICI.NS] fetching fresh data
+2026-12-06 11:27:19,222 [INFO] src.ingestion: [GICRE.NS] fetching fresh data
+2026-12-06 11:27:20,168 [INFO] src.ingestion: [MARUTI.NS] fetching fresh data
+2026-12-06 11:27:21,155 [INFO] src.ingestion: [TMPV.NS] fetching fresh data
+2026-12-06 11:27:22,118 [INFO] src.ingestion: [TMCV.NS] fetching fresh data
+2026-12-06 11:27:23,135 [INFO] src.ingestion: [M&M.NS] fetching fresh data
+2026-12-06 11:27:24,149 [INFO] src.ingestion: [EICHERMOT.NS] fetching fresh data
+2026-12-06 11:27:25,055 [INFO] src.ingestion: [HEROMOTOCO.NS] fetching fresh data
+2026-12-06 11:27:26,078 [INFO] src.ingestion: [BAJAJ-AUTO.NS] fetching fresh data
+2026-12-06 11:27:26,987 [INFO] src.ingestion: [TVSMOTOR.NS] fetching fresh data
+2026-12-06 11:27:27,932 [INFO] src.ingestion: [ASHOKLEY.NS] fetching fresh data
+2026-12-06 11:27:28,794 [INFO] src.ingestion: [BHARATFORG.NS] fetching fresh data
+2026-12-06 11:27:29,741 [INFO] src.ingestion: [MOTHERSON.NS] fetching fresh data
+2026-12-06 11:27:30,641 [INFO] src.ingestion: [BOSCHLTD.NS] fetching fresh data
+2026-12-06 11:27:31,488 [INFO] src.ingestion: [MRF.NS] fetching fresh data
+2026-12-06 11:27:32,402 [INFO] src.ingestion: [ENDURANCE.NS] fetching fresh data
+2026-12-06 11:27:33,312 [INFO] src.ingestion: [EXIDEIND.NS] fetching fresh data
+2026-12-06 11:27:34,256 [INFO] src.ingestion: [ARE&M.NS] fetching fresh data
+2026-12-06 11:27:35,238 [INFO] src.ingestion: [SUNDRMFAST.NS] fetching fresh data
+2026-12-06 11:27:36,146 [INFO] src.ingestion: [UNOMINDA.NS] fetching fresh data
+2026-12-06 11:27:37,062 [INFO] src.ingestion: [SUNPHARMA.NS] fetching fresh data
+2026-12-06 11:27:38,008 [INFO] src.ingestion: [DRREDDY.NS] fetching fresh data
+2026-12-06 11:27:39,061 [INFO] src.ingestion: [CIPLA.NS] fetching fresh data
+2026-12-06 11:27:40,092 [INFO] src.ingestion: [DIVISLAB.NS] fetching fresh data
+2026-12-06 11:27:41,049 [INFO] src.ingestion: [LUPIN.NS] fetching fresh data
+2026-12-06 11:27:42,009 [INFO] src.ingestion: [AUROPHARMA.NS] fetching fresh data
+2026-12-06 11:27:43,013 [INFO] src.ingestion: [BIOCON.NS] fetching fresh data
+2026-12-06 11:27:43,890 [INFO] src.ingestion: [TORNTPHARM.NS] fetching fresh data
+2026-12-06 11:27:44,829 [INFO] src.ingestion: [ALKEM.NS] fetching fresh data
+2026-12-06 11:27:45,808 [INFO] src.ingestion: [ABBOTINDIA.NS] fetching fresh data
+2026-12-06 11:27:46,682 [INFO] src.ingestion: [APOLLOHOSP.NS] fetching fresh data
+2026-12-06 11:27:47,576 [INFO] src.ingestion: [FORTIS.NS] fetching fresh data
+2026-12-06 11:27:48,632 [INFO] src.ingestion: [LALPATHLAB.NS] fetching fresh data
+2026-12-06 11:27:49,550 [INFO] src.ingestion: [METROPOLIS.NS] fetching fresh data
+2026-12-06 11:27:50,506 [INFO] src.ingestion: [GLAND.NS] fetching fresh data
+2026-12-06 11:27:51,380 [INFO] src.ingestion: [LAURUSLABS.NS] fetching fresh data
+2026-12-06 11:27:52,226 [INFO] src.ingestion: [GLENMARK.NS] fetching fresh data
+2026-12-06 11:27:53,284 [INFO] src.ingestion: [IPCALAB.NS] fetching fresh data
+2026-12-06 11:27:54,222 [INFO] src.ingestion: [HINDUNILVR.NS] fetching fresh data
+2026-12-06 11:27:55,166 [INFO] src.ingestion: [ITC.NS] fetching fresh data
+2026-12-06 11:27:56,051 [INFO] src.ingestion: [NESTLEIND.NS] fetching fresh data
+2026-12-06 11:27:56,957 [INFO] src.ingestion: [BRITANNIA.NS] fetching fresh data
+2026-12-06 11:27:57,961 [INFO] src.ingestion: [DABUR.NS] fetching fresh data
+2026-12-06 11:27:58,793 [INFO] src.ingestion: [GODREJCP.NS] fetching fresh data
+2026-12-06 11:27:59,646 [INFO] src.ingestion: [MARICO.NS] fetching fresh data
+2026-12-06 11:28:00,525 [INFO] src.ingestion: [COLPAL.NS] fetching fresh data
+2026-12-06 11:28:01,379 [INFO] src.ingestion: [TATACONSUM.NS] fetching fresh data
+2026-12-06 11:28:02,329 [INFO] src.ingestion: [VBL.NS] fetching fresh data
+2026-12-06 11:28:03,451 [INFO] src.ingestion: [UNITDSPR.NS] fetching fresh data
+2026-12-06 11:28:04,394 [INFO] src.ingestion: [EMAMILTD.NS] fetching fresh data
+2026-12-06 11:28:05,296 [INFO] src.ingestion: [TATASTEEL.NS] fetching fresh data
+2026-12-06 11:28:06,833 [INFO] src.ingestion: [JSWSTEEL.NS] fetching fresh data
+2026-12-06 11:28:07,903 [INFO] src.ingestion: [HINDALCO.NS] fetching fresh data
+2026-12-06 11:28:08,784 [INFO] src.ingestion: [VEDL.NS] fetching fresh data
+2026-12-06 11:28:09,752 [INFO] src.ingestion: [COALINDIA.NS] fetching fresh data
+2026-12-06 11:28:10,646 [INFO] src.ingestion: [NMDC.NS] fetching fresh data
+2026-12-06 11:28:11,542 [INFO] src.ingestion: [SAIL.NS] fetching fresh data
+2026-12-06 11:28:12,471 [INFO] src.ingestion: [JINDALSTEL.NS] fetching fresh data
+2026-12-06 11:28:13,378 [INFO] src.ingestion: [APLAPOLLO.NS] fetching fresh data
+2026-12-06 11:28:14,444 [INFO] src.ingestion: [NATIONALUM.NS] fetching fresh data
+2026-12-06 11:28:15,300 [INFO] src.ingestion: [HINDCOPPER.NS] fetching fresh data
+2026-12-06 11:28:16,218 [INFO] src.ingestion: [RATNAMANI.NS] fetching fresh data
+2026-12-06 11:28:17,138 [INFO] src.ingestion: [HINDZINC.NS] fetching fresh data
+2026-12-06 11:28:18,085 [INFO] src.ingestion: [WELCORP.NS] fetching fresh data
+2026-12-06 11:28:18,997 [INFO] src.ingestion: [JSL.NS] fetching fresh data
+2026-12-06 11:28:19,899 [INFO] src.ingestion: [RELIANCE.NS] fetching fresh data
+2026-12-06 11:28:20,923 [INFO] src.ingestion: [ONGC.NS] fetching fresh data
+2026-12-06 11:28:22,005 [INFO] src.ingestion: [BPCL.NS] fetching fresh data
+2026-12-06 11:28:22,942 [INFO] src.ingestion: [IOC.NS] fetching fresh data
+2026-12-06 11:28:23,862 [INFO] src.ingestion: [GAIL.NS] fetching fresh data
+2026-12-06 11:28:24,721 [INFO] src.ingestion: [NTPC.NS] fetching fresh data
+2026-12-06 11:28:25,626 [INFO] src.ingestion: [POWERGRID.NS] fetching fresh data
+2026-12-06 11:28:26,518 [INFO] src.ingestion: [TATAPOWER.NS] fetching fresh data
+2026-12-06 11:28:27,501 [INFO] src.ingestion: [ADANIGREEN.NS] fetching fresh data
+2026-12-06 11:28:28,441 [INFO] src.ingestion: [ADANIPOWER.NS] fetching fresh data
+2026-12-06 11:28:29,425 [INFO] src.ingestion: [TORNTPOWER.NS] fetching fresh data
+2026-12-06 11:28:30,394 [INFO] src.ingestion: [LT.NS] fetching fresh data
+2026-12-06 11:28:31,515 [INFO] src.ingestion: [SIEMENS.NS] fetching fresh data
+2026-12-06 11:28:32,552 [INFO] src.ingestion: [ABB.NS] fetching fresh data
+2026-12-06 11:28:33,548 [INFO] src.ingestion: [HAL.NS] fetching fresh data
+2026-12-06 11:28:34,564 [INFO] src.ingestion: [BEL.NS] fetching fresh data
+2026-12-06 11:28:35,459 [INFO] src.ingestion: [BHEL.NS] fetching fresh data
+2026-12-06 11:28:36,447 [INFO] src.ingestion: [CUMMINSIND.NS] fetching fresh data
+2026-12-06 11:28:37,457 [INFO] src.ingestion: [THERMAX.NS] fetching fresh data
+2026-12-06 11:28:38,392 [INFO] src.ingestion: [POLYCAB.NS] fetching fresh data
+2026-12-06 11:28:39,322 [INFO] src.ingestion: [KEI.NS] fetching fresh data
+2026-12-06 11:28:40,323 [INFO] src.ingestion: [HAVELLS.NS] fetching fresh data
+2026-12-06 11:28:41,184 [INFO] src.ingestion: [CROMPTON.NS] fetching fresh data
+2026-12-06 11:28:42,172 [INFO] src.ingestion: [SUPREMEIND.NS] fetching fresh data
+2026-12-06 11:28:43,233 [INFO] src.ingestion: [ASTRAL.NS] fetching fresh data
+2026-12-06 11:28:44,108 [INFO] src.ingestion: [GRINDWELL.NS] fetching fresh data
+2026-12-06 11:28:45,025 [INFO] src.ingestion: [CARBORUNIV.NS] fetching fresh data
+2026-12-06 11:28:45,983 [INFO] src.ingestion: [TIMKEN.NS] fetching fresh data
+2026-12-06 11:28:46,902 [INFO] src.ingestion: [SKFINDIA.NS] fetching fresh data
+2026-12-06 11:28:47,763 [INFO] src.ingestion: [SRF.NS] fetching fresh data
+2026-12-06 11:28:48,766 [INFO] src.ingestion: [PIIND.NS] fetching fresh data
+2026-12-06 11:28:49,650 [INFO] src.ingestion: [DEEPAKNTR.NS] fetching fresh data
+2026-12-06 11:28:50,541 [INFO] src.ingestion: [AARTIIND.NS] fetching fresh data
+2026-12-06 11:28:51,607 [INFO] src.ingestion: [NAVINFLUOR.NS] fetching fresh data
+2026-12-06 11:28:52,616 [INFO] src.ingestion: [UPL.NS] fetching fresh data
+2026-12-06 11:28:53,579 [INFO] src.ingestion: [COROMANDEL.NS] fetching fresh data
+2026-12-06 11:28:54,460 [INFO] src.ingestion: [CHAMBLFERT.NS] fetching fresh data
+2026-12-06 11:28:55,350 [INFO] src.ingestion: [GNFC.NS] fetching fresh data
+2026-12-06 11:28:56,188 [INFO] src.ingestion: [PIDILITIND.NS] fetching fresh data
+2026-12-06 11:28:57,091 [INFO] src.ingestion: [TATACHEM.NS] fetching fresh data
+2026-12-06 11:28:57,997 [INFO] src.ingestion: [GHCL.NS] fetching fresh data
+2026-12-06 11:28:58,878 [INFO] src.ingestion: [TITAN.NS] fetching fresh data
+2026-12-06 11:28:59,913 [INFO] src.ingestion: [DMART.NS] fetching fresh data
+2026-12-06 11:29:00,892 [INFO] src.ingestion: [TRENT.NS] fetching fresh data
+2026-12-06 11:29:01,865 [INFO] src.ingestion: [BATAINDIA.NS] fetching fresh data
+2026-12-06 11:29:02,792 [INFO] src.ingestion: [PAGEIND.NS] fetching fresh data
+2026-12-06 11:29:03,724 [INFO] src.ingestion: [JUBLFOOD.NS] fetching fresh data
+2026-12-06 11:29:04,705 [INFO] src.ingestion: [VOLTAS.NS] fetching fresh data
+2026-12-06 11:29:05,685 [INFO] src.ingestion: [DIXON.NS] fetching fresh data
+2026-12-06 11:29:06,708 [INFO] src.ingestion: [RELAXO.NS] fetching fresh data
+2026-12-06 11:29:07,650 [INFO] src.ingestion: [KAJARIACER.NS] fetching fresh data
+2026-12-06 11:29:08,684 [INFO] src.ingestion: [WHIRLPOOL.NS] fetching fresh data
+2026-12-06 11:29:09,671 [INFO] src.ingestion: [BLUESTARCO.NS] fetching fresh data
+2026-12-06 11:29:10,694 [INFO] src.ingestion: [PGHH.NS] fetching fresh data
+2026-12-06 11:29:11,605 [INFO] src.ingestion: [GILLETTE.NS] fetching fresh data
+2026-12-06 11:29:12,482 [INFO] src.ingestion: [BHARTIARTL.NS] fetching fresh data
+2026-12-06 11:29:13,429 [INFO] src.ingestion: [IDEA.NS] fetching fresh data
+2026-12-06 11:29:14,378 [INFO] src.ingestion: [INDUSTOWER.NS] fetching fresh data
+2026-12-06 11:29:15,401 [INFO] src.ingestion: [PVRINOX.NS] fetching fresh data
+2026-12-06 11:29:16,429 [INFO] src.ingestion: [ZEEL.NS] fetching fresh data
+2026-12-06 11:29:17,362 [INFO] src.ingestion: [ADANIPORTS.NS] fetching fresh data
+2026-12-06 11:29:18,354 [INFO] src.ingestion: [ADANIENT.NS] fetching fresh data
+2026-12-06 11:29:19,420 [INFO] src.ingestion: [GMRAIRPORT.NS] fetching fresh data
+2026-12-06 11:29:20,476 [INFO] src.ingestion: [CONCOR.NS] fetching fresh data
+2026-12-06 11:29:21,478 [INFO] src.ingestion: [IRCTC.NS] fetching fresh data
+2026-12-06 11:29:22,511 [INFO] src.ingestion: [INDIGO.NS] fetching fresh data
+2026-12-06 11:29:23,538 [INFO] src.ingestion: [RVNL.NS] fetching fresh data
+2026-12-06 11:29:24,568 [INFO] src.ingestion: [IRCON.NS] fetching fresh data
+2026-12-06 11:29:25,428 [INFO] src.ingestion: [NBCC.NS] fetching fresh data
+2026-12-06 11:29:26,370 [INFO] src.ingestion: [NCC.NS] fetching fresh data
+2026-12-06 11:29:27,426 [INFO] src.ingestion: [MAZDOCK.NS] fetching fresh data
+2026-12-06 11:29:28,276 [INFO] src.ingestion: [COCHINSHIP.NS] fetching fresh data
+2026-12-06 11:29:29,236 [INFO] src.ingestion: [DLF.NS] fetching fresh data
+2026-12-06 11:29:30,129 [INFO] src.ingestion: [GODREJPROP.NS] fetching fresh data
+2026-12-06 11:29:31,163 [INFO] src.ingestion: [OBEROIRLTY.NS] fetching fresh data
+2026-12-06 11:29:32,022 [INFO] src.ingestion: [PRESTIGE.NS] fetching fresh data
+2026-12-06 11:29:32,946 [INFO] src.ingestion: [PHOENIXLTD.NS] fetching fresh data
+2026-12-06 11:29:33,980 [INFO] src.ingestion: [SOBHA.NS] fetching fresh data
+2026-12-06 11:29:34,856 [INFO] src.ingestion: Fetched 200/201 tickers successfully
+2026-12-06 11:29:34,856 [WARNING] src.ingestion: Failed tickers (excluded from downstream, not silently zeroed): ['LTIM.NS']
+2026-12-06 11:29:34,856 [INFO] __main__: Ingestion validation passed: 200/201 tickers (100%)
+2026-12-06 11:29:34,856 [INFO] __main__: === Stage 2/8: Cleaning ===
+2026-12-06 11:29:34,861 [WARNING] src.cleaning: [LTIM.NS] EXCLUDED: ingestion failed: yfinance returned an empty info payload for LTIM.NS (no exception, but no usable data — likely a transient Yahoo-side issue or an invalid/delisted symbol)
+2026-12-06 11:29:34,861 [INFO] src.cleaning: [ABB.NS] non-critical missing fields: ['return_on_equity']
+2026-12-06 11:29:34,861 [INFO] src.cleaning: [AUBANK.NS] non-critical missing fields: ['ev_to_ebitda', 'debt_to_equity']
+2026-12-06 11:29:34,861 [INFO] src.cleaning: [AXISBANK.NS] non-critical missing fields: ['ev_to_ebitda', 'debt_to_equity']
+2026-12-06 11:29:34,861 [WARNING] src.cleaning: [BAJAJHLDNG.NS] outlier values flagged: ['net_margin']
+2026-12-06 11:29:34,861 [INFO] src.cleaning: [BAJAJHLDNG.NS] non-critical missing fields: ['debt_to_equity']
+2026-12-06 11:29:34,861 [INFO] src.cleaning: [BAJFINANCE.NS] non-critical missing fields: ['ev_to_ebitda']
+2026-12-06 11:29:34,861 [INFO] src.cleaning: [BANDHANBNK.NS] non-critical missing fields: ['ev_to_ebitda', 'debt_to_equity']
+2026-12-06 11:29:34,861 [INFO] src.cleaning: [BANKBARODA.NS] non-critical missing fields: ['ev_to_ebitda', 'debt_to_equity']
+2026-12-06 11:29:34,861 [INFO] src.cleaning: [BANKINDIA.NS] non-critical missing fields: ['ev_to_ebitda', 'debt_to_equity']
+2026-12-06 11:29:34,861 [INFO] src.cleaning: [CANBK.NS] non-critical missing fields: ['ev_to_ebitda', 'debt_to_equity']
+2026-12-06 11:29:34,861 [INFO] src.cleaning: [CENTRALBK.NS] non-critical missing fields: ['ev_to_ebitda', 'debt_to_equity']
+2026-12-06 11:29:34,861 [INFO] src.cleaning: [CHOLAFIN.NS] non-critical missing fields: ['ev_to_ebitda']
+2026-12-06 11:29:34,861 [INFO] src.cleaning: [CROMPTON.NS] non-critical missing fields: ['trailing_pe']
+2026-12-06 11:29:34,861 [INFO] src.cleaning: [FEDERALBNK.NS] non-critical missing fields: ['ev_to_ebitda', 'debt_to_equity']
+2026-12-06 11:29:34,861 [INFO] src.cleaning: [GICRE.NS] non-critical missing fields: ['debt_to_equity']
+2026-12-06 11:29:34,861 [WARNING] src.cleaning: [GMRAIRPORT.NS] negative/zero equity — DuPont ROE math will be invalid downstream
+2026-12-06 11:29:34,861 [INFO] src.cleaning: [GMRAIRPORT.NS] non-critical missing fields: ['return_on_equity', 'debt_to_equity']
+2026-12-06 11:29:34,861 [WARNING] src.cleaning: [GODREJPROP.NS] outlier values flagged: ['ev_to_ebitda']
+2026-12-06 11:29:34,861 [WARNING] src.cleaning: [HCLTECH.NS] outlier values flagged: ['ev_to_ebitda']
+2026-12-06 11:29:34,861 [INFO] src.cleaning: [HDFCBANK.NS] non-critical missing fields: ['ev_to_ebitda', 'debt_to_equity']
+2026-12-06 11:29:34,861 [INFO] src.cleaning: [HUDCO.NS] non-critical missing fields: ['ev_to_ebitda']
+2026-12-06 11:29:34,861 [INFO] src.cleaning: [ICICIBANK.NS] non-critical missing fields: ['ev_to_ebitda', 'debt_to_equity']
+2026-12-06 11:29:34,861 [WARNING] src.cleaning: [IDEA.NS] negative/zero equity — DuPont ROE math will be invalid downstream
+2026-12-06 11:29:34,861 [INFO] src.cleaning: [IDEA.NS] non-critical missing fields: ['return_on_equity', 'debt_to_equity']
+2026-12-06 11:29:34,861 [INFO] src.cleaning: [IDFCFIRSTB.NS] non-critical missing fields: ['ev_to_ebitda', 'debt_to_equity']
+2026-12-06 11:29:34,861 [WARNING] src.cleaning: [INDIGO.NS] outlier values flagged: ['debt_to_equity']
+2026-12-06 11:29:34,861 [INFO] src.cleaning: [INDIGO.NS] non-critical missing fields: ['trailing_pe']
+2026-12-06 11:29:34,861 [INFO] src.cleaning: [INDUSINDBK.NS] non-critical missing fields: ['ev_to_ebitda', 'debt_to_equity']
+2026-12-06 11:29:34,862 [WARNING] src.cleaning: [INFY.NS] outlier values flagged: ['ev_to_ebitda']
+2026-12-06 11:29:34,862 [INFO] src.cleaning: [IOB.NS] non-critical missing fields: ['ev_to_ebitda', 'debt_to_equity']
+2026-12-06 11:29:34,862 [INFO] src.cleaning: [IRFC.NS] non-critical missing fields: ['ev_to_ebitda']
+2026-12-06 11:29:34,862 [INFO] src.cleaning: [KOTAKBANK.NS] non-critical missing fields: ['ev_to_ebitda', 'debt_to_equity']
+2026-12-06 11:29:34,862 [INFO] src.cleaning: [LICHSGFIN.NS] non-critical missing fields: ['ev_to_ebitda']
+2026-12-06 11:29:34,862 [INFO] src.cleaning: [LICI.NS] non-critical missing fields: ['debt_to_equity']
+2026-12-06 11:29:34,862 [INFO] src.cleaning: [MANAPPURAM.NS] non-critical missing fields: ['ev_to_ebitda']
+2026-12-06 11:29:34,862 [INFO] src.cleaning: [MUTHOOTFIN.NS] non-critical missing fields: ['ev_to_ebitda']
+2026-12-06 11:29:34,862 [INFO] src.cleaning: [PFC.NS] non-critical missing fields: ['ev_to_ebitda']
+2026-12-06 11:29:34,862 [INFO] src.cleaning: [PNB.NS] non-critical missing fields: ['ev_to_ebitda', 'debt_to_equity']
+2026-12-06 11:29:34,862 [INFO] src.cleaning: [POONAWALLA.NS] non-critical missing fields: ['ev_to_ebitda']
+2026-12-06 11:29:34,862 [INFO] src.cleaning: [RBLBANK.NS] non-critical missing fields: ['ev_to_ebitda', 'debt_to_equity']
+2026-12-06 11:29:34,862 [INFO] src.cleaning: [RECLTD.NS] non-critical missing fields: ['ev_to_ebitda']
+2026-12-06 11:29:34,862 [INFO] src.cleaning: [SBICARD.NS] non-critical missing fields: ['ev_to_ebitda']
+2026-12-06 11:29:34,862 [INFO] src.cleaning: [SBILIFE.NS] non-critical missing fields: ['debt_to_equity']
+2026-12-06 11:29:34,862 [INFO] src.cleaning: [SBIN.NS] non-critical missing fields: ['ev_to_ebitda', 'debt_to_equity']
+2026-12-06 11:29:34,862 [INFO] src.cleaning: [SHRIRAMFIN.NS] non-critical missing fields: ['ev_to_ebitda']
+2026-12-06 11:29:34,862 [INFO] src.cleaning: [SIEMENS.NS] non-critical missing fields: ['return_on_equity']
+2026-12-06 11:29:34,862 [INFO] src.cleaning: [TATACHEM.NS] non-critical missing fields: ['trailing_pe']
+2026-12-06 11:29:34,862 [INFO] src.cleaning: [TMCV.NS] non-critical missing fields: ['return_on_equity']
+2026-12-06 11:29:34,862 [INFO] src.cleaning: [TMPV.NS] non-critical missing fields: ['trailing_pe']
+2026-12-06 11:29:34,862 [INFO] src.cleaning: [UCOBANK.NS] non-critical missing fields: ['ev_to_ebitda', 'debt_to_equity']
+2026-12-06 11:29:34,862 [INFO] src.cleaning: [UNIONBANK.NS] non-critical missing fields: ['ev_to_ebitda', 'debt_to_equity']
+2026-12-06 11:29:34,862 [INFO] src.cleaning: [VBL.NS] non-critical missing fields: ['return_on_equity']
+2026-12-06 11:29:34,862 [WARNING] src.cleaning: [ZEEL.NS] outlier values flagged: ['ev_to_ebitda']
+2026-12-06 11:29:34,864 [INFO] src.cleaning: Derived ROE as net_margin x asset_turnover for 4/200 tickers where Yahoo returned no returnOnEquity (flagged in the roe_derived column)
+2026-12-06 11:29:34,868 [INFO] src.cleaning: Cleaned 200/201 tickers -> data/processed/cleaned_universe.csv
+2026-12-06 11:29:34,868 [INFO] src.cleaning: Full flag audit trail -> data/processed/cleaning_flags.csv
+2026-12-06 11:29:34,868 [INFO] __main__: Cleaning validation passed: 200/201 tickers retained (100%)
+2026-12-06 11:29:34,869 [INFO] __main__: === Stage 3/8: Scoring ===
+2026-12-06 11:29:34,905 [INFO] src.scoring: Scored 200 companies -> data/processed/scored_universe.csv
+2026-12-06 11:29:34,905 [INFO] src.scoring: Top 10 shortlist -> data/processed/shortlist_top_n.csv
+2026-12-06 11:29:34,905 [WARNING] src.scoring: 25 companies scored on fewer than all 4 buckets (reweighted, not zero-filled) — see 'buckets_used' column: ['UNIONBANK.NS', 'BANKINDIA.NS', 'CANBK.NS', 'GICRE.NS', 'LICI.NS', 'IOB.NS', 'IDEA.NS', 'PNB.NS', 'CENTRALBK.NS', 'FEDERALBNK.NS', 'AXISBANK.NS', 'BANKBARODA.NS', 'HDFCBANK.NS', 'AUBANK.NS', 'BANDHANBNK.NS', 'ICICIBANK.NS', 'SBIN.NS', 'KOTAKBANK.NS', 'INDUSINDBK.NS', 'UCOBANK.NS', 'SBILIFE.NS', 'IDFCFIRSTB.NS', 'GMRAIRPORT.NS', 'RBLBANK.NS', 'BAJAJHLDNG.NS']
+2026-12-06 11:29:34,906 [INFO] __main__: Scoring validation passed: 200 companies ranked, all scores in valid range
+2026-12-06 11:29:34,906 [INFO] __main__: === Stage 4/8: Comps + DuPont ===
+2026-12-06 11:29:34,916 [INFO] src.comps_dupont: Comps + DuPont report for top 10 -> data/processed/comps_dupont_report.csv
+2026-12-06 11:29:34,917 [WARNING] src.comps_dupont: 2 companies have a DuPont-implied ROE that diverges >5pp from reported ROE (possible data inconsistency, worth a manual check): ['POLYCAB.NS', 'HINDZINC.NS']
+2026-12-06 11:29:34,917 [INFO] __main__: === Stage 5/8: Explainability ===
+2026-12-06 11:29:34,938 [INFO] src.explainability: Explanations for top 10 companies -> data/processed/explanations.csv
+2026-12-06 11:29:34,938 [INFO] __main__: === Stage 6/8: Baseline Comparison ===
+2026-12-06 11:29:34,942 [INFO] src.baseline_comparison: Baseline comparison -> data/processed/baseline_comparison.csv
+2026-12-06 11:29:34,942 [INFO] __main__: === Stage 7/8: Acquisition Likelihood ===
+2026-12-06 11:29:34,944 [INFO] src.acquisition_likelihood: 2 companies excluded from acquisition-likelihood scoring (negative/zero equity — financial distress, not a value-target thesis): ['IDEA.NS', 'GMRAIRPORT.NS']
+2026-12-06 11:29:34,950 [INFO] src.acquisition_likelihood: Acquisition likelihood scoring -> data/processed/acquisition_likelihood.csv
+2026-12-06 11:29:34,950 [INFO] __main__: === Stage 8/8: Historical Snapshot ===
+2026-12-06 11:29:34,955 [INFO] src.history_tracker: Recorded shortlist snapshot for 2026-12-06 (10 companies) -> data/history/shortlist_history.csv (5 distinct days tracked so far)
+2026-12-06 11:29:34,959 [INFO] src.history_tracker: Recorded acquisition-likelihood snapshot for 2026-12-06 (10 companies) -> data/history/acquisition_likelihood_history.csv (5 distinct days tracked so far)
+2026-12-06 11:29:34,959 [INFO] __main__: === Pipeline completed successfully ===
+2026-12-06 11:29:34,959 [INFO] __main__:   ingestion: {'total': 201, 'ok': 200}
+2026-12-06 11:29:34,959 [INFO] __main__:   cleaning: {'retained': 200, 'input': 201}
+2026-12-06 11:29:34,959 [INFO] __main__:   scoring: {'ranked': 200}
+2026-12-06 11:29:34,959 [INFO] __main__:   comps_dupont: {'companies': 10}
+2026-12-06 11:29:34,959 [INFO] __main__:   explainability: {'companies': 10}
+2026-12-06 11:29:34,959 [INFO] __main__:   baseline_comparison: {'correlation': np.float64(0.4812317846347414), 'overlap_pct': 0.1}
+2026-12-06 11:29:34,959 [INFO] __main__:   acquisition_likelihood: {'companies': 10}
+2026-12-06 11:29:34,959 [INFO] __main__:   history_tracker: {'recorded': True}
